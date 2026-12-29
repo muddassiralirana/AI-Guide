@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#03070c">
+<meta name="description" content="A cinematic guide to artificial intelligence: narrow AI, machine learning, deep learning, generative models, AGI, and the wider AI landscape.">
+<title>Artificial Intelligence — Types, methods, and the road ahead</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="styles/site.css">
+<script defer src="story/atlas.js"></script>
+<script defer src="rendering/scene.js"></script>
+<script defer src="audio/pulse.js?v=toggle"></script>
+<script defer src="rendering/mind.js"></script>
+<script defer src="story/journey.js"></script>
+</head>
+<body>
+<header>
+  <a class="brand" href="#home" aria-label="Artificial Intelligence home">
+    <svg viewBox="0 0 50 54" aria-hidden="true">
+      <circle cx="25" cy="27" r="16" fill="none" stroke="currentColor" stroke-width="2"/>
+      <circle cx="25" cy="27" r="5" fill="currentColor"/>
+      <path d="M25 7v8M25 39v8M7 27h8M35 27h8M12 14l6 6M32 34l6 6M38 14l-6 6M18 34l-6 6" stroke="currentColor" stroke-width="2"/>
+    </svg>
+    <span>Learning<br>guide</span>
+  </a>
+  <nav aria-label="Main">
+    <a href="#home" aria-current="page">Home</a>
+    <a href="#narrow">Story</a>
+    <button data-cast>Types</button>
+    <a href="#atlas">Atlas</a>
+  </nav>
+  <button id="motion" aria-pressed="true" aria-label="Motion"><i></i><span>Motion <b>on</b></span></button>
+</header>
+<main>
+ <div id="journey">
+  <div id="screen">
+   <div id="space" aria-hidden="true"><i></i><i></i><i></i></div>
+   <div id="photos" aria-hidden="true">
+    <img src="assets/hero-mind.jpg" alt="" fetchpriority="high">
+    <img src="assets/narrow-ai.jpg" alt="">
+    <img src="assets/machine-learning.jpg" alt="">
+    <img src="assets/deep-learning.jpg" alt="">
+    <img src="assets/neural-mind.jpg" alt="">
+    <img src="assets/generative-ai.jpg" alt="">
+    <img src="assets/agi.jpg" alt="">
+    <img src="assets/asi.jpg" alt="">
+    <img src="assets/symbolic-ai.jpg" alt="">
+    <img src="assets/atlas.jpg" alt="" fetchpriority="high">
+   </div>
+   <div id="planet" hidden aria-hidden="true"></div>
+   <div id="grade"></div><div id="flare"></div>
+   <button id="reveal" aria-pressed="false" aria-label="Reveal symbolic AI"><span>Reveal symbolic AI</span></button>
+   <section class="beat intro" aria-label="Artificial Intelligence">
+    <h1><span>ARTIFICIAL</span>
+     <svg viewBox="0 0 1000 125" role="img" aria-label="Intelligence">
+      <defs>
+       <linearGradient id="metal" x2="0" y2="1">
+        <stop stop-color="#f4fbff"/><stop offset=".28" stop-color="#9ad8ea"/><stop offset=".51" stop-color="#e8f7ff"/>
+        <stop offset=".55" stop-color="#6aa8c4"/><stop offset=".85" stop-color="#4d7f96"/><stop offset="1" stop-color="#d7eef6"/>
+       </linearGradient>
+       <text id="title" x="500" y="111" text-anchor="middle" textLength="985" lengthAdjust="spacingAndGlyphs">INTELLIGENCE</text>
+      </defs>
+      <use href="#title" y="4" fill="#16303a" stroke="#071218" stroke-width="4"/>
+      <use href="#title" fill="url(#metal)" stroke="#d7f4ff" stroke-width=".9"/>
+     </svg>
+    </h1>
+    <p>Machines that perceive, learn, reason, and create.</p>
+   </section>
+   <section class="beat chapter narrow">
+    <small>Capability &nbsp; / &nbsp; Today’s working systems</small>
+    <h2>Narrow AI</h2>
+    <p>One task, mastered. Chess, translation, recommendations, and vision.</p>
+    <button data-cast="Capability">See capability types ↗</button>
+   </section>
+   <section class="beat chapter learn">
+    <small>Method &nbsp; / &nbsp; Learning from data</small>
+    <h2>Machine <span>Learning</span></h2>
+    <p>Systems that improve from examples instead of only from handwritten rules.</p>
+    <button data-cast="Learning">See learning methods ↗</button>
+   </section>
+   <section class="beat chapter deep">
+    <small>Architecture &nbsp; / &nbsp; Many layers</small>
+    <h2>Deep Learning</h2>
+    <p>Neural networks that build perception from pixels, sound, and language.</p>
+    <button data-cast="Architectures">See architectures ↗</button>
+   </section>
+   <section class="beat domain">
+    <small>Interactive &nbsp; / &nbsp; A model of a mind</small>
+    <h2>The<br> Mind</h2>
+    <button id="summon" aria-pressed="false">Summon the mind in 3D</button>
+    <p>Drag the core to turn it, or use the arrow keys when focused.</p>
+    <div class="powers" aria-label="Mind modes">
+     <button data-spell="0" aria-pressed="true">Perceive</button>
+     <button data-spell="1" aria-pressed="false">Reason</button>
+     <button data-spell="2" aria-pressed="false">Generate</button>
+    </div>
+    <button id="resetMind">Reset position</button>
+   </section>
+   <div id="moveMind" tabindex="0" role="group" aria-label="Move the neural mind with arrow keys. Press Enter to cycle modes." inert></div>
+   <section class="beat impact generate">
+    <small>Creation &nbsp; / &nbsp; New content</small>
+    <h2>Generative AI</h2>
+    <p>Models that write, draw, speak, code, and compose.</p>
+    <button data-cast="Generative">See generative models ↗</button>
+   </section>
+   <section class="beat impact horizon">
+    <small>Horizon &nbsp; / &nbsp; Research goals</small>
+    <h2>AGI &amp; ASI</h2>
+    <p>General intelligence across tasks, then capability beyond human minds.</p>
+    <button data-cast="Capability">See the capability ladder ↗</button>
+   </section>
+   <section class="beat map">
+    <small>Landscape &nbsp; / &nbsp; Fields and ideas</small>
+    <h2>AI Atlas</h2>
+    <div id="districts" role="group" aria-label="Explore the pins"></div>
+    <div id="residents" aria-live="polite"><h3></h3><div></div></div>
+   </section>
+   <div id="passage" aria-hidden="true"><small></small><span></span></div>
+   <div id="rail" role="navigation" aria-label="Chapters">
+    <a href="#home" aria-label="Artificial Intelligence"></a>
+    <a href="#narrow" aria-label="Narrow AI"></a>
+    <a href="#learn" aria-label="Machine Learning"></a>
+    <a href="#deep" aria-label="Deep Learning"></a>
+    <a href="#mind" aria-label="The Mind"></a>
+    <a href="#generate" aria-label="Generative AI"></a>
+    <a href="#horizon" aria-label="AGI and ASI"></a>
+    <a href="#atlas" aria-label="AI Atlas"></a>
+   </div>
+   <div class="base">
+    <div class="count"><span>01</span><i></i><b>08</b></div>
+    <a href="#narrow" id="next">Scroll to explore</a>
+    <button id="sound" aria-pressed="false" aria-label="Turn sound on"><i aria-hidden="true"></i> <span>Sound on</span></button>
+   </div>
+  </div>
+  <div id="stops" aria-hidden="true">
+    <div id="home"></div><div id="narrow"></div><div id="learn"></div><div id="deep"></div>
+    <div id="mind"></div><div id="generate"></div><div id="horizon"></div><div id="atlas"></div>
+  </div>
+ </div>
+</main>
+<footer>
+ <a href="#home">Back to top ↑</a>
+ <strong>Educational guide</strong> · A cinematic map of artificial intelligence.
+ <p class="byline">Made by <strong>Muddassir Ali Rana</strong> · <a href="https://muddassiralirana.netlify.app/" target="_blank" rel="noopener noreferrer">Portfolio ↗</a></p>
+ <p>This site explains widely taught categories: capability (narrow, general, super), functionality (reactive, limited memory, theory of mind, self-aware), learning methods, architectures, generative models, agents, and safety. AGI and ASI are research goals, not products you can buy today.</p>
+ <p>Use <b>Types</b> to search the encyclopedia. Open a card, then jump to its place on the atlas. Arrow keys move between chapters. Motion and Sound can be toggled independently. If WebGL is unavailable, the still images remain.</p>
+</footer>
+<dialog id="roster" aria-labelledby="rosterTitle">
+ <div class="castHead"><h2 id="rosterTitle">AI Types</h2><button id="close" aria-label="Close types" autofocus>Close ×</button></div>
+ <div class="castBody">
+  <div id="portrait" aria-live="polite" aria-atomic="true">
+   <div class="energy"></div><div id="still"><img alt=""></div>
+   <div class="identity"><small></small><h3></h3><p></p><button id="locate"></button><a target="_blank" rel="noopener"></a></div>
+  </div>
+  <div class="browse">
+   <div class="filters">
+    <input type="search" placeholder="Find a type, method, or idea" aria-label="Find a type, method, or idea">
+    <select aria-label="Filter types"><option value="">All groups</option></select>
+   </div>
+   <div id="matches" role="status"></div>
+   <div id="roles"></div>
+  </div>
+ </div>
+ <p class="note">Select a name to read what it is, how it works, and where it sits on the atlas.</p>
+</dialog>
+</body>
+</html>
